@@ -1,0 +1,45 @@
+{
+  "name": "nft-arena-masters",
+  "version": "1.0.0",
+  "description": "NFT Arena Masters - A modern NFT gaming platform with exceptional UI/UX",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@tailwindcss/forms": "^0.5.7",
+    "@headlessui/react": "^1.7.17",
+    "@heroicons/react": "^2.0.18",
+    "framer-motion": "^10.16.4",
+    "clsx": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@types/react": "^18.2.25",
+    "@types/react-dom": "^18.2.10",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^8.51.0",
+    "eslint-config-next": "^14.0.0",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.3.5",
+    "typescript": "^5.2.2"
+  },
+  "keywords": [
+    "nft",
+    "gaming",
+    "arena",
+    "masters",
+    "ui",
+    "ux",
+    "modern",
+    "responsive"
+  ],
+  "author": "NFT Arena Masters Team",
+  "license": "MIT"
+}
